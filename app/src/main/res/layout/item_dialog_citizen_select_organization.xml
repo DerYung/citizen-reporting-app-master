@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#99000000"
+    android:orientation="vertical"
+    android:gravity="bottom"
+    tools:context=".citizen.CitizenReportFormActivity">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bottom_sheet_background"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            android:background="#E0E0E0" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/actor"
+            android:text="Select Organization"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/search_bar_white_background"
+            android:drawableEnd="@drawable/ic_search"
+            android:drawableTint="#00BCD4"
+            android:hint="Search"
+            android:textColorHint="#9E9E9E"
+            android:textColor="@color/black"
+            android:paddingHorizontal="16dp"
+            android:inputType="text"
+            android:maxLines="1" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/organizations_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1"
+            android:minHeight="250dp"
+            tools:listitem="@layout/item_select_organization" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp">
+
+            <Button
+                android:id="@+id/back_button"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:text="BACK"
+                android:textColor="@color/black"
+                android:fontFamily="@font/actor"
+                android:textSize="14sp"
+                android:background="@drawable/back_button_background"
+                app:backgroundTint="@null"/>
+
+            <Button
+                android:id="@+id/next_button"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1.5"
+                android:layout_marginStart="8dp"
+                android:text="NEXT"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/actor"
+                android:textSize="14sp"
+                android:drawableEnd="@drawable/ic_arrow_forward"
+                android:paddingEnd="16dp"
+                android:background="@drawable/next_button_background"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

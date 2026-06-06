@@ -1,0 +1,157 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:76: error: cannot find symbol
+        actionSearch = view.findViewById(R.id.action_search);
+        ^
+  symbol:   variable actionSearch
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:77: error: cannot find symbol
+        searchLayout = view.findViewById(R.id.search_layout);
+        ^
+  symbol:   variable searchLayout
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:78: error: cannot find symbol
+        searchInput = view.findViewById(R.id.search_input);
+        ^
+  symbol:   variable searchInput
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:79: error: cannot find symbol
+        emptyState = view.findViewById(R.id.empty_state);
+        ^
+  symbol:   variable emptyState
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:111: error: cannot find symbol
+        actionSearch.setOnClickListener(v -> toggleSearch());
+        ^
+  symbol:   variable actionSearch
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:114: error: cannot find symbol
+        searchInput.addTextChangedListener(new TextWatcher() {
+        ^
+  symbol:   variable searchInput
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:134: error: cannot find symbol
+        searchLayout.setVisibility(isSearchVisible ? View.VISIBLE : View.GONE);
+        ^
+  symbol:   variable searchLayout
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:137: error: cannot find symbol
+            searchInput.setText("");
+            ^
+  symbol:   variable searchInput
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:145: error: cannot find symbol
+        emptyState.setVisibility(View.GONE);
+        ^
+  symbol:   variable emptyState
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:176: error: cannot find symbol
+            emptyState.setVisibility(View.VISIBLE);
+            ^
+  symbol:   variable emptyState
+  location: class AdminManageResourcesFragment
+C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:179: error: cannot find symbol
+            emptyState.setVisibility(View.GONE);
+            ^
+  symbol:   variable emptyState
+  location: class AdminManageResourcesFragment
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+11 errors
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/keste/AndroidStudioProjects/citizen-reporting-app/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:76: error: cannot find symbol
+          actionSearch = view.findViewById(R.id.action_search);
+          ^
+    symbol:   variable actionSearch
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:77: error: cannot find symbol
+          searchLayout = view.findViewById(R.id.search_layout);
+          ^
+    symbol:   variable searchLayout
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:78: error: cannot find symbol
+          searchInput = view.findViewById(R.id.search_input);
+          ^
+    symbol:   variable searchInput
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:79: error: cannot find symbol
+          emptyState = view.findViewById(R.id.empty_state);
+          ^
+    symbol:   variable emptyState
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:111: error: cannot find symbol
+          actionSearch.setOnClickListener(v -> toggleSearch());
+          ^
+    symbol:   variable actionSearch
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:114: error: cannot find symbol
+          searchInput.addTextChangedListener(new TextWatcher() {
+          ^
+    symbol:   variable searchInput
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:134: error: cannot find symbol
+          searchLayout.setVisibility(isSearchVisible ? View.VISIBLE : View.GONE);
+          ^
+    symbol:   variable searchLayout
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:137: error: cannot find symbol
+              searchInput.setText("");
+              ^
+    symbol:   variable searchInput
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:145: error: cannot find symbol
+          emptyState.setVisibility(View.GONE);
+          ^
+    symbol:   variable emptyState
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:176: error: cannot find symbol
+              emptyState.setVisibility(View.VISIBLE);
+              ^
+    symbol:   variable emptyState
+    location: class AdminManageResourcesFragment
+  C:\Users\keste\AndroidStudioProjects\citizen-reporting-app\app\src\main\java\com\example\reportly\admin\AdminManageResourcesFragment.java:179: error: cannot find symbol
+              emptyState.setVisibility(View.GONE);
+              ^
+    symbol:   variable emptyState
+    location: class AdminManageResourcesFragment
+  Note: Some input files use or override a deprecated API.
+  Note: Recompile with -Xlint:deprecation for details.
+  11 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 5s
+20 actionable tasks: 1 executed, 19 up-to-date

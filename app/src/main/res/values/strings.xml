@@ -1,0 +1,392 @@
+<resources>
+    <string name="app_name">ReportLY</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="roles">
+        <item>Citizen</item>
+        <item>Admin</item>
+    </string-array>
+
+    <string-array name="report_categories">
+        <item>Lost Item</item>
+        <item>Road Incident</item>
+        <item>Corruption</item>
+    </string-array>
+
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <string-array name="citizenship_options">
+        <item>Malaysian</item>
+        <item>Non-Malaysian</item>
+    </string-array>
+
+    <string-array name="race_options">
+        <item>Malay</item>
+        <item>Chinese</item>
+        <item>Indian</item>
+        <item>Others</item>
+    </string-array>
+
+    <string-array name="religion_options">
+        <item>Muslim</item>
+        <item>Buddhist</item>
+        <item>Hindu</item>
+        <item>Others</item>
+    </string-array>
+
+    <!-- Malaysian States and Federal Territories -->
+    <string-array name="malaysia_states">
+        <item>Johor</item>
+        <item>Kedah</item>
+        <item>Kelantan</item>
+        <item>Kuala Lumpur</item>
+        <item>Melaka</item>
+        <item>Negeri Sembilan</item>
+        <item>Pahang</item>
+        <item>Perak</item>
+        <item>Perlis</item>
+        <item>Pulau Pinang</item>
+        <item>Sabah</item>
+        <item>Sarawak</item>
+        <item>Selangor</item>
+        <item>Terengganu</item>
+    </string-array>
+
+    <!-- Cities by State -->
+    <string-array name="cities_johor">
+        <item>Batu Pahat</item>
+        <item>Iskandar Puteri</item>
+        <item>Johor Bahru Selatan</item>
+        <item>Johor Bahru Utara</item>
+        <item>Kluang</item>
+        <item>Kota Tinggi</item>
+        <item>Kulaijaya</item>
+        <item>Ledang</item>
+        <item>Mersing</item>
+        <item>Muar</item>
+        <item>Nusajaya</item>
+        <item>Pontian</item>
+        <item>Segamat</item>
+        <item>Seri Alam</item>
+    </string-array>
+
+    <string-array name="cities_kedah">
+        <item>Baling</item>
+        <item>Bandar Bharu</item>
+        <item>Kota Setar</item>
+        <item>Kuala Muda</item>
+        <item>Kubang Pasu</item>
+        <item>Kulim</item>
+        <item>Langkawi</item>
+        <item>Padang Terap</item>
+        <item>Pendang</item>
+        <item>Sik</item>
+        <item>Yan</item>
+    </string-array>
+
+    <string-array name="cities_kelantan">
+        <item>Bachok</item>
+        <item>Gua Musang</item>
+        <item>Jeli</item>
+        <item>Kota Bahru</item>
+        <item>Kuala Krai</item>
+        <item>Machang</item>
+        <item>Pasir Mas</item>
+        <item>Pasir Puteh</item>
+        <item>Tanah Merah</item>
+        <item>Tumpat</item>
+    </string-array>
+
+    <string-array name="cities_kuala_lumpur">
+        <item>Brickfields</item>
+        <item>Cheras</item>
+        <item>Dang Wangi</item>
+        <item>Putrajaya</item>
+        <item>Sentul</item>
+        <item>Wangsa Maju</item>
+    </string-array>
+
+    <string-array name="cities_melaka">
+        <item>Alor Gajah</item>
+        <item>Jasin</item>
+        <item>Melaka Tengah</item>
+    </string-array>
+
+    <string-array name="cities_negeri_sembilan">
+        <item>Jelebu</item>
+        <item>Jempol</item>
+        <item>Kuala Pilah</item>
+        <item>Nilai</item>
+        <item>Port Dickson</item>
+        <item>Rembau</item>
+        <item>Seremban</item>
+        <item>Tampin</item>
+    </string-array>
+
+    <string-array name="cities_pahang">
+        <item>Bentong</item>
+        <item>Bera</item>
+        <item>Cameron Highlands</item>
+        <item>Jerantut</item>
+        <item>Kuala Lipis</item>
+        <item>Kuantan</item>
+        <item>Maran</item>
+        <item>Pekan</item>
+        <item>Raub</item>
+        <item>Rompin</item>
+        <item>Temerloh</item>
+    </string-array>
+
+    <string-array name="cities_perak">
+        <item>Batu Gajah</item>
+        <item>Gerik</item>
+        <item>Hilir Perak</item>
+        <item>Ipoh</item>
+        <item>Kampar</item>
+        <item>Kerian</item>
+        <item>Kuala Kangsar</item>
+        <item>Manjung</item>
+        <item>Pengkalan Hulu</item>
+        <item>Perak Tengah</item>
+        <item>Selama</item>
+        <item>Sungai Siput</item>
+        <item>Taiping</item>
+        <item>Tanjong Malim</item>
+        <item>Tapah</item>
+    </string-array>
+
+    <string-array name="cities_perlis">
+        <item>Arau</item>
+        <item>Kangar</item>
+        <item>Padang Besar</item>
+    </string-array>
+
+    <string-array name="cities_pulau_pinang">
+        <item>Barat Daya (Balik Pulau)</item>
+        <item>Seberang Perai Selatan (Nibong Tebal)</item>
+        <item>Seberang Perai Tengah (Bukit Mertajam)</item>
+        <item>Seberang Perai Utara (Bertam)</item>
+        <item>Timur Laut (Georgetown)</item>
+    </string-array>
+
+    <string-array name="cities_sabah">
+        <item>Beaufort</item>
+        <item>Beluran</item>
+        <item>Keningau</item>
+        <item>Kinabatangan</item>
+        <item>Kota Belud</item>
+        <item>Kota Kinabalu</item>
+        <item>Kota Kinabatangan</item>
+        <item>Kota Marudu</item>
+        <item>Kudat</item>
+        <item>Kunak</item>
+        <item>Labuan</item>
+        <item>Lahad Datu</item>
+        <item>Papar</item>
+        <item>Penampang</item>
+        <item>Ranau</item>
+        <item>Sandakan</item>
+        <item>Sandakan (Luar Bandar)</item>
+        <item>Semporna</item>
+        <item>Sipitang</item>
+    </string-array>
+
+    <string-array name="cities_sarawak">
+        <item>Bau</item>
+        <item>Belaga</item>
+        <item>Betong</item>
+        <item>Bintulu</item>
+        <item>Dalat</item>
+        <item>Julau</item>
+        <item>Kanowit</item>
+        <item>Kapit</item>
+        <item>Kota Samarahan</item>
+        <item>Kuching</item>
+        <item>Lawas</item>
+        <item>Limbang</item>
+        <item>Lubuk Antu</item>
+        <item>Lundu</item>
+        <item>Marudi</item>
+        <item>Matu Daro</item>
+        <item>Meradong</item>
+        <item>Miri</item>
+        <item>Mukah</item>
+    </string-array>
+
+    <string-array name="cities_selangor">
+        <item>Ampang Jaya</item>
+        <item>Gombak</item>
+        <item>Hulu Selangor</item>
+        <item>Kajang</item>
+        <item>Klang Selatan</item>
+        <item>Klang Utara</item>
+        <item>KLIA</item>
+        <item>Kuala Langat</item>
+        <item>Kuala Selangor</item>
+        <item>Petaling Jaya</item>
+        <item>Petaling Jaya Selatan</item>
+        <item>Sabak Bernam</item>
+        <item>Sepang</item>
+        <item>Serdang</item>
+        <item>Sungai Buloh</item>
+        <item>Shah Alam</item>
+        <item>Subang Jaya</item>
+    </string-array>
+
+    <string-array name="cities_terengganu">
+        <item>Besut</item>
+        <item>Dungun</item>
+        <item>Hulu Terengganu</item>
+        <item>Kemaman</item>
+        <item>Kuala Terengganu</item>
+        <item>Marang</item>
+        <item>Setiu</item>
+    </string-array>
+
+    <string-array name="ownership_options">
+        <item>Personal</item>
+        <item>Company</item>
+        <item>Government - PDRM</item>
+        <item>Government - Others</item>
+    </string-array>
+
+    <string-array name="agency_options">
+        <item>Jabatan Pendaftaran Negara</item>
+        <item>Other Agency</item>
+    </string-array>
+
+    <string-array name="owner_of_identification_card_options">
+        <item>Personal</item>
+        <item>Son</item>
+        <item>Daughter</item>
+        <item>Father</item>
+        <item>Mother</item>
+        <item>Grandfather</item>
+        <item>Grandmother</item>
+        <item>Husband</item>
+        <item>Wife</item>
+        <item>Younger Brother</item>
+        <item>Elder Brother</item>
+        <item>Younger Sister</item>
+        <item>Elder Sister</item>
+        <item>Cousin</item>
+    </string-array>
+
+    <string-array name="reason_of_journey">
+        <item>Work</item>
+        <item>Personal</item>
+    </string-array>
+
+    <string-array name="no_of_passengers">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+    </string-array>
+
+    <string-array name="pathway_no">
+        <item>BKE Expressway (BKE)</item>
+        <item>ELITE Expressway (ELITE-E6)</item>
+        <item>NKVE Expressway (NKVE)</item>
+        <item>North-South Highway (North-E2)</item>
+        <item>North-South Highway (South-E1)</item>
+    </string-array>
+
+    <string-array name="reason_of_incident">
+        <item>Avoid/Collision with Object/Animal</item>
+        <item>Road Condition</item>
+        <item>Vehicle Issues</item>
+        <item>Slipped off Road</item>
+    </string-array>
+
+    <string-array name="damage_position">
+        <item>Front</item>
+        <item>Back</item>
+        <item>Left</item>
+        <item>Right</item>
+    </string-array>
+
+    <string-array name="corruption_identification_type">
+        <item>New Identification Card</item>
+        <item>Old Identification Card</item>
+        <item>Passport</item>
+        <item>Police/Soldier Identification Card</item>
+    </string-array>
+
+    <string-array name="file_types">
+        <item>None</item>
+        <item>.pdf</item>
+        <item>.word</item>
+        <item>.png</item>
+        <item>.jpg</item>
+        <item>.mov</item>
+        <item>.txt</item>
+    </string-array>
+
+    <string-array name="resource_categories">
+        <item>Civic Rights</item>
+        <item>Safety</item>
+        <item>Ethics</item>
+    </string-array>
+
+    <string-array name="input_types">
+        <item>Multiple Choice</item>
+        <item>Checkbox</item>
+        <item>Dropdown</item>
+        <item>Number</item>
+        <item>File Upload</item>
+        <item>Time</item>
+        <item>Date</item>
+        <item>Short Text</item>
+        <item>Paragraph</item>
+    </string-array>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.\n\n
+        Suspendisse interdum ornare ante. Aliquam nec cursus lorem. Morbi id magna felis. Vivamus
+        egestas, est a condimentum egestas, turpis nisl iaculis ipsum, in dictum tellus dolor sed
+        neque. Morbi tellus erat, dapibus ut sem a, iaculis tincidunt dui. Interdum et malesuada
+        fames ac ante ipsum primis in faucibus. Curabitur et eros porttitor, ultricies urna vitae,
+        molestie nibh. Phasellus at commodo eros, non aliquet metus. Sed maximus nisl nec dolor
+        bibendum, vel congue leo egestas.\n\n
+        Sed interdum tortor nibh, in sagittis risus mollis quis. Curabitur mi odio, condimentum sit
+        amet auctor at, mollis non turpis. Nullam pretium libero vestibulum, finibus orci vel,
+        molestie quam. Fusce blandit tincidunt nulla, quis sollicitudin libero facilisis et. Integer
+        interdum nunc ligula, et fermentum metus hendrerit id. Vestibulum lectus felis, dictum at
+        lacinia sit amet, tristique id quam. Cras eu consequat dui. Suspendisse sodales nunc ligula,
+        in lobortis sem porta sed. Integer id ultrices magna, in luctus elit. Sed a pellentesque
+        est.\n\n
+        Aenean nunc velit, lacinia sed dolor sed, ultrices viverra nulla. Etiam a venenatis nibh.
+        Morbi laoreet, tortor sed facilisis varius, nibh orci rhoncus nulla, id elementum leo dui
+        non lorem. Nam mollis ipsum quis auctor varius. Quisque elementum eu libero sed commodo. In
+        eros nisl, imperdiet vel imperdiet et, scelerisque a mauris. Pellentesque varius ex nunc,
+        quis imperdiet eros placerat ac. Duis finibus orci et est auctor tincidunt. Sed non viverra
+        ipsum. Nunc quis augue egestas, cursus lorem at, molestie sem. Morbi a consectetur ipsum, a
+        placerat diam. Etiam vulputate dignissim convallis. Integer faucibus mauris sit amet finibus
+        convallis.\n\n
+        Phasellus in aliquet mi. Pellentesque habitant morbi tristique senectus et netus et
+        malesuada fames ac turpis egestas. In volutpat arcu ut felis sagittis, in finibus massa
+        gravida. Pellentesque id tellus orci. Integer dictum, lorem sed efficitur ullamcorper,
+        libero justo consectetur ipsum, in mollis nisl ex sed nisl. Donec maximus ullamcorper
+        sodales. Praesent bibendum rhoncus tellus nec feugiat. In a ornare nulla. Donec rhoncus
+        libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
+        vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
+    </string>
+
+</resources>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bottom_sheet_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="#BDBDBD" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/actor"
+                android:text="Actions"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:columnCount="2"
+                android:useDefaultMargins="true">
+
+                <Button
+                    android:id="@+id/btnVerify"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="12dp"
+                    android:text="Verify"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#BCBBBB"
+                    app:strokeWidth="1dp" />
+
+                <Button
+                    android:id="@+id/btnForward"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="12dp"
+                    android:text="Forward"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#BCBBBB"
+                    app:strokeWidth="1dp" />
+
+                <Button
+                    android:id="@+id/btnResolve"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="12dp"
+                    android:text="Mark as Resolved"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#BCBBBB"
+                    app:strokeWidth="1dp" />
+
+                <Button
+                    android:id="@+id/btnReject"
+                    android:layout_width="0dp"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="12dp"
+                    android:text="Reject"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#BCBBBB"
+                    app:strokeWidth="1dp" />
+
+            </GridLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutOrgSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/actor"
+                    android:text="Select Organization"
+                    android:textColor="@color/teal"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/etSearchOrg"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:background="@drawable/button_unselected_background"
+                    android:hint="Type agency name..."
+                    android:paddingHorizontal="12dp"
+                    android:drawableEnd="@drawable/ic_search"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:layout_marginTop="8dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvOrgSuggestions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="@android:color/white"
+                    android:elevation="4dp"
+                    android:visibility="gone"
+                    android:nestedScrollingEnabled="false"
+                    android:layout_marginBottom="8dp"/>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/actor"
+                android:text="Add comment"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/etComment"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/button_unselected_background"
+                android:gravity="top"
+                android:hint="Add text"
+                android:padding="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp">
+
+                <Button
+                    android:id="@+id/btnReset"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/white"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="16dp"
+                    android:text="RESET"
+                    android:textColor="#9E9E9E"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp"
+                    app:strokeColor="#BCBBBB"
+                    app:strokeWidth="1dp" />
+
+                <Button
+                    android:id="@+id/btnApply"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/teal"
+                    android:fontFamily="@font/actor"
+                    android:paddingVertical="16dp"
+                    android:text="APPLY"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp"
+                    app:cornerRadius="8dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

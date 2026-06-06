@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Button Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/teal" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+
+    <!-- Circle for Icon -->
+    <item
+        android:width="32dp"
+        android:height="32dp"
+        android:right="12dp"
+        android:gravity="end|center_vertical">
+        <shape android:shape="oval">
+            <solid android:color="@color/dark_teal" />
+        </shape>
+    </item>
+
+    <!-- Arrow Icon -->
+    <item
+        android:drawable="@drawable/ic_arrow_forward"
+        android:width="20dp"
+        android:height="20dp"
+        android:right="18dp"
+        android:gravity="end|center_vertical"/>
+</layer-list>

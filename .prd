@@ -1,0 +1,131 @@
+This Product Requirements Document (PRD) consolidates everything we have discussed: the business goals from your PDF, the technical architecture (Firebase), and the specific security implementation (Application-Level Encryption) we developed.
+
+You can use this document for your project submission or as a blueprint for your teammates.
+
+-----
+
+# Product Requirements Document (PRD)
+
+**Project Name:** Secure Citizen Reporting App (MyAduan Secure)
+**Version:** 1.0
+**Status:** Draft
+**Platform:** Android (Java)
+
+-----
+
+## 1\. Executive Summary
+
+The goal is to develop a mobile application that empowers Malaysian citizens to report civil issues (e.g., potholes) and criminal misconduct (e.g., corruption) safely and efficiently. [cite\_start]The application prioritizes **whistleblower protection** by implementing military-grade encryption for personal data, ensuring compliance with the *Whistleblower Protection Act 2010*[cite: 37, 51].
+
+## 2\. Problem Statement
+
+[cite\_start]Citizens often hesitate to report sensitive issues like corruption due to fear of identity exposure and retaliation[cite: 36, 38]. [cite\_start]While portals exist (e.g., RMP e-Reporting, MACC), there is a need for a unified mobile solution that guarantees technical anonymity while satisfying legal requirements for evidence[cite: 4, 20].
+
+## 3\. Target Audience
+
+  * **Primary Users (Citizens):** Individuals reporting infrastructure damage (potholes) or misconduct (corruption/bribery).
+  * [cite\_start]**Secondary Users (Admins/Officers):** Government officials (PDRM, MACC, Public Works) who review and investigate reports[cite: 2, 20].
+
+-----
+
+## 4\. Functional Requirements
+
+### 4.1 Reporting Module
+
+  * [cite\_start]**User Input:** The app must accept the following data points[cite: 28]:
+      * [cite\_start]**Category:** Selection between "Road/Infrastructure" or "Corruption/Crime"[cite: 14, 29].
+      * [cite\_start]**Description:** Text details of the incident[cite: 15].
+      * [cite\_start]**Evidence:** Ability to upload photos (e.g., pothole images)[cite: 18].
+      * **Location:** GPS coordinates or manual address entry.
+      * **Personal Details (Optional/Protected):** Name, IC Number, Phone Number (for follow-up).
+
+### 4.2 Security & Privacy Module (The "CryptoManager")
+
+  * **Application-Level Encryption:** The app must encrypt sensitive fields (*Name, IC, Phone*) **before** the data leaves the phone.
+  * **Key Storage:** Encryption keys must be generated and stored safely in the **Android Keystore System** to prevent extraction.
+  * **Public Data:** Non-sensitive data (*Description, Category, Timestamp*) should remain readable for data analysis and sorting.
+
+### 4.3 Data Submission
+
+  * **Offline Support:** If the user has no internet, the report must be saved locally and auto-uploaded when connectivity is restored (using Firestore capability).
+  * [cite\_start]**Real-time Status:** Users should be able to see the status of their report (e.g., "Received", "Investigation", "Action Taken")[cite: 27].
+
+-----
+
+## 5\. Technical Architecture
+
+### 5.1 Tech Stack
+
+  * **Frontend:** Android Native (Java/XML).
+  * **Backend (BaaS):** Google Firebase.
+  * **Database:** Cloud Firestore (NoSQL Document Store).
+  * **Storage:** Firebase Cloud Storage (for images).
+  * **Cryptography Library:** Android Keystore System + `javax.crypto` (AES/CBC/PKCS7).
+
+### 5.2 Data Model (Firestore Schema)
+
+The database will use a `reports` collection. Each document represents one report.
+
+**Document Structure:**
+
+```json
+{
+  "report_id": "auto_generated_id",
+  "category": "Corruption",        // readable
+  "description": "Officer asking for bribe...", // readable
+  "timestamp": 1732520000,
+  "status": "Pending",
+  "reporter_identity": {
+      "name_encrypted": "Xy7#b9Lm...",  // Base64 Encrypted String
+      "ic_encrypted": "Kp2$mQ1...",     // Base64 Encrypted String
+      "phone_encrypted": "J8s@1w..."    // Base64 Encrypted String
+  },
+  "iv_vector": "..." // (Optional: can be stored here or packed with data)
+}
+```
+
+### 5.3 Security Implementation Flow
+
+1.  **Generation:** App generates a symmetric **AES key** inside the Android Keystore (if one doesn't exist).
+2.  **Encryption:** When user clicks "Submit", the `CryptoManager` class converts sensitive strings to bytes, encrypts them using the key, and returns a Base64 string.
+3.  **Transmission:** The encrypted payload is sent to Firestore over **HTTPS** (TLS 1.2+).
+4.  **Storage:** Data rests in Google Cloud (Encrypted at Rest by default).
+5.  **Access:** Only the Admin Web Portal (possessing the corresponding decryption logic/keys) can revert the Base64 strings to readable text.
+
+-----
+
+## 6\. Legal & Compliance Alignment
+
+This technical design directly addresses the legal requirements found in the project documentation:
+
+| Legal Requirement | Project Implementation |
+| :--- | :--- |
+| [cite\_start]**MACC Act 2009 (Sec 65):** Protect identity of informants[cite: 52]. | **Field-Level Encryption:** Identity fields are scrambled. Even DB admins cannot read them without the key. |
+| [cite\_start]**Whistleblower Protection Act 2010:** Confidential information protection[cite: 37, 51]. | **Android Keystore:** Keys are hardware-backed, ensuring they cannot be easily stolen from the app. |
+| **PDPA 2010:** Practical steps to secure personal data. | **Hybrid Security:** Using HTTPS (Transit) + Firestore Encryption (Rest) + Application Encryption (Data). |
+
+-----
+
+## 7\. User Flow (Based on "Proses Aduan")
+
+[cite\_start][cite: 27]
+
+1.  **Start:** User opens App.
+2.  [cite\_start]**Input:** User fills in "Maklumat Aduan" (Complaint Info)[cite: 28].
+3.  **Secure:** App encrypts specific fields (Name/IC) in the background.
+4.  **Submit:** Report sent to Firebase.
+5.  **Process (Admin):**
+      * *System* routes report based on Category (PDRM vs. MACC).
+      * [cite\_start]*Committee* evaluates the info ("Jawatankuasa Menilai")[cite: 27].
+      * [cite\_start]*Decision:* "Rasuah" (Corruption) or "Tidak Berasuns" (Unfounded)[cite: 29].
+6.  **Action:** Admin updates status -\> User receives notification.
+
+-----
+
+## 8\. Next Steps for Development
+
+1.  **Setup:** Configure Firebase Project and download `google-services.json`.
+2.  **Core:** Implement `CryptoManager.java` (The class we wrote).
+3.  **UI:** Build the input form (Activity/XML).
+4.  **Integration:** Connect the Form -\> CryptoManager -\> Firestore.
+5.  **Testing:** Verify "Hacker View" in Firebase Console (ensure text is garbled).

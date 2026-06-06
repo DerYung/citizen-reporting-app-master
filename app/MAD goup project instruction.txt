@@ -1,0 +1,257 @@
+WIA2007 Mobile Application Development: Group Project (30%)
+
+Theme: Mobile Application and SDGs: Making Technology Purposeful for a Better Future
+
+
+A. Purpose
+This group project is all about learning with purpose. You�ll be applying your mobile app development skills to create a solution for a meaningful cause that supports a Sustainable Development Goal (SDG) of your choice.
+Working in teams of six (6), your mission is to plan, design, and build a mobile application that addresses your chosen SDG. Details of the project requirements are provided in the following sections.
+Each team member is expected to contribute at least 20 hours over the semester to complete the project. Additional time may be required if your mobile application includes more features or involves greater complexity. Strive to maintain a balance between the time invested and the overall comprehensiveness of your application. Successful projects are not built overnight, hence, apply your project management skills to plan effectively, collaborate efficiently, and avoid the last-minute rush toward the end of the semester.
+By the end of this project, you�ll not only have improved your technical development skills, but also experienced how technology can have an impact in the world.
+
+B. Project Description
+The Sustainable Development Goals (SDGs) are a collection of 17 interlinked global objectives (https://sdgs.un.org/goals) that serve as a �shared blueprint for peace and prosperity for people and the planet, now and into the future.�
+
+For this project, your group will select one SDG and one of its specific targets, then design and develop a mobile application that addresses the target. Refer to Appendix 1 for brief descriptions of selected SDG targets and examples of relevant apps. You are also encouraged to propose innovative app ideas beyond those listed.
+
+Each group shall:
+1. Explore and understand the motivation and ideas behind the SDGs by reading scientific, technical, or news articles, watching educational videos, or listening to podcasts before selecting one SDG for your assignment.
+2. Identify one specific target under your chosen SDG to focus your app design and development efforts.
+3. Identify the modules and functional requirements of your mobile application.
+a. Functional requirements refer to what the system must do.
+b. Example:
+i. Module: Authentication and Authorization
+ii. Functional requirements:
+1. The user shall be able to log in using a username and password.
+2. The user shall be able to reset their password.
+4. Identify non-functional requirements of the mobile application.
+a. Non-functional requirements describe how well the system performs its functions.
+b. Example:
+i. The system shall load a page within three seconds with 50 concurrent users.
+ii. The system shall continue to deliver its expected functionalities when supporting up to 100 concurrent users
+5. Design the app�s activities, user interface, and database structure.
+6. Develop the mobile application and perform appropriate testing to verify that all functional and non-functional requirements are met.
+7. Record a 10�15 minute video showcasing the key features of your mobile application and explaining how the non-functional requirements have been fulfilled.
+8. Prepare a comprehensive report that documents the project process, technical implementation details, and outcomes.
+
+Additional credit will be awarded if your group:
+1. Identifies potential stakeholders related to your chosen SDG target.
+2. Conducts interviews or surveys with stakeholders to elicit requirements, perform user testing, and/or gather testimonials.
+
+C. Group Formation and Execution
+1. Each group shall consist of six (6) members from the same tutorial group or from groups supervised by the same lecturer.
+2. If a group intends to have fewer or more than six members, or to include members from tutorial groups handled by different lecturers, a formal application with valid justification must be submitted to the respective lecturers for approval.
+3. Each group must appoint one group leader who will serve as the main point of contact with the lecturer and be responsible for coordinating communication, submission of the project video, report, and other related tasks.
+4. Every group must agree upon and register a group name.
+5. The group leaders shall register their groups via https://forms.gle/FWRQdEntjDRs3x1w7 by Tuesday 21 October 2025.
+6. Each member must assume a specific project role, such as project manager, software architect, lead developer, developer, game designer, database developer, or tester. Groups may include some or all of these roles, and may introduce additional roles if necessary for the project.
+7. All members must actively participate in development activities; no member should be responsible solely for documentation.
+8. The roles, responsibilities, and tasks assigned and completed by each member must be clearly documented in the final project report.
+9. Groups are encouraged to use online collaboration tools (e.g., GitHub, Trello, etc.) to support effective teamwork and project coordination.
+10. Project assessments will be conducted in Week 13 (video submission) and Week 14 (report submission).
+D. Deliverables
+I. Video Recorded Presentation (Weeks 13) � 10%
+Each team is required to submit a 10�15 minute video-recorded presentation showcasing the developed mobile application and demonstrating how it fulfils the identified functional and non-functional requirements. The presentation should provide a clear, structured, and engaging overview of the project�s key outcomes and technical achievements.
+
+The video should include the following components:
+1. Project Overview
+Introduce the chosen SDG and target addressed by your mobile application, explaining how the app contributes to achieving them.
+2. System Demonstration
+Present the key features and modules of your mobile application in action. Each feature demonstrated should be clearly linked to its corresponding functional requirements described in the report. Show how users interact with the app�s interface and navigate between major activities.
+3. Design and Usability Considerations
+Highlight the major design principles and assumptions adopted in your user interface (UI) and user experience (UX). Explain how colour schemes, layouts, and interaction flows were designed to support usability and accessibility.
+4. Technical Implementation
+Briefly explain the development tools, frameworks, and data management approach used. Where relevant, include short code snippets, architecture diagrams, or backend explanations to illustrate how the system works behind the scenes.
+5. Verification of Non-Functional Requirements
+Demonstrate or describe how the application meets the identified non-functional requirements (e.g., performance, usability, security, scalability). Provide examples, test results, or measurements where applicable.
+6. Team Contributions
+Each group member must present the parts of the system they were responsible for, explaining their specific contributions and technical roles in the development process.
+7. Closing Summary
+Conclude the video by summarizing the main achievements of your project, lessons learned, and potential future improvements.
+
+The video should be professionally presented, clear in audio and visuals, and within the 10�15 minute duration limit.
+Submission due: 12pm, Friday 16 January 2026
+II. Final Report (Week 14) � 20%
+The final report serves as comprehensive documentation of your team�s project journey, from problem understanding to implementation and evaluation. It consolidates both the technical depth and collaborative effort of the team. The report should not exceed 15 pages (excluding appendices) and 2500 words, formatted in 12-point Times New Roman, double spacing (except for tables).
+Your report should include the following sections:
+1. Introduction and Problem Context
+Provide an overview of the chosen SDG and the selected target. Explain the relevance of your proposed mobile application to the chosen target.
+2. System Requirements
+a. Findings from User Study: Summarize insights from interviews or surveys conducted to understand user needs.
+b. Functional Requirements: At least five modules, each with three detailed functional requirements, describing how each functionality contributes to achieving the selected SDG target.
+c. Non-functional Requirements: Up to two non-functional requirements, with clear justifications for their importance to your app�s success.
+3. Architecture and Design
+Present the key elements of your app design, including user interface (UI) layout and design principles, draft activities with suitable colour schemes, and database or data structure design.
+4. System Implementation
+Describe the collaborative development environment, coding style and conventions, and provide representative source code segments of key features, supported by relevant UI screenshots.
+5. Testing and Validation
+Explain the testing strategies and approaches used to verify that both functional and non-functional requirements are achieved.
+6. Team Roles and Contributions
+Document the roles, responsibilities and tasks completed of each team member throughout the project, supported with evidence such as Git commit logs or Trello reports.
+7. References and academic writing
+Include all cited sources (e.g. news reports, journal and conference papers) in an appropriate academic referencing format.
+
+Submission due: 12pm, Friday 23 January 2026
+
+
+
+E. Assessments
+The project will be assessed according to a set of evaluation criteria, each with its corresponding weightage as outlined in the following section. Each criterion reflects a key aspect of your project�s quality, from technical implementation to teamwork and presentation.
+
+Performance for each criterion will be assessed using the following scale, with corresponding scores and quality descriptors provided for each type of evaluation (oral presentation, technical content, or written work). Scores will be awarded based on how well your project demonstrates understanding, creativity, technical soundness, and effective collaboration in achieving the identified SDG target.
+
+Quality
+Excellent
+Good
+Average
+Poor
+Very Poor
+Score
+9-10
+7-8
+5-6
+3-4
+0-2
+Oral Presentation
+Highly engaging and technically sound.
+Clear and well-organized presentation with minor issues.
+Meets basic requirements but lacks polish or depth.
+Disorganized, incomplete, or unclear.
+None or fails to meet minimum expectations.
+Technical Content
+Demonstrates deep understanding, innovation, and strong justification.
+Meets expectations with clear, accurate, and well-executed work.
+Adequate effort, shows reasonable understanding with minor gaps
+Weak execution, limited understanding or incomplete work.
+Minimal or no effort, fails to meet basic requirements.
+Written Work
+Polished and professional academic writing that enhances comprehension
+Mostly well-written and formatted; minor issues only.
+Adequate but requires editing for clarity and consistency.
+Unpolished or inconsistent writing, distracts from content.
+Disorganized, error-prone, or non-academic writing.
+
+
+I. Video Recorded Presentation (Weeks 13) � 10%
+
+No
+Criteria
+Weightage
+1
+Project Overview
+Provides a clear, compelling introduction to the SDG and target; explains strong, logical alignment between the app and the SDG objectives.
+10
+2
+System Demonstration
+Demonstrates all major features seamlessly; functions are clearly mapped to requirements; app runs smoothly with professional flow.
+30
+3
+Design and Usability Considerations
+UI/UX principles clearly articulated and well-reflected in design; shows high usability, accessibility, and aesthetic appeal.
+10
+4
+Technical Implementation
+Clear, concise explanation of tools, frameworks, and data handling; shows solid understanding of system architecture with examples or visuals.
+20
+5
+Verification of Non-Functional Requirements
+Provides concrete evidence (tests, results, examples) showing that non-functional requirements are met.
+10
+6
+Team Contributions
+Each member presents confidently on their assigned part; roles are clear, balanced, and technically justified.
+10
+7
+Closing Summary
+Ends with a concise summary highlighting key achievements, lessons learned, and potential improvements; leaves a professional impression.
+10
+TOTAL
+100
+
+II. Final Report (Week 14) � 20%
+
+No
+Criteria
+Weightage
+1
+Introduction and Problem Context
+Clearly explains the SDG, target, and relevance of the app; demonstrates strong understanding of problem context
+10
+2
+System requirements
+
+* User Study Findings
+Provides comprehensive, insightful summary of user interviews/surveys; clearly informs system requirements.
+5
+
+* Functional Requirements
+At least 5 modules, each with 3 clear, well-justified functional requirements fully aligned with the selected SDG target.
+15
+
+* Non-Functional Requirements
+Up to 2 non-functional requirements clearly justified and essential for app success.
+5
+3
+Architecture and Design
+Well-structured UI/UX, draft activities, colour schemes, and database/data structures; design principles clearly explained
+10
+4
+System Implementation
+Collaborative environment, coding style, conventions, and key source code segments clearly documented; screenshots support implementation.
+20
+5
+Testing and Validation
+Clear description of testing strategies; evidence shows verification of functional and non-functional requirements.
+15
+6
+Team Roles and Contributions
+Roles and responsibilities fully documented; contributions supported with evidence (Git/Trello logs).
+10
+7
+References and academic writing
+All sources properly cited in consistent academic style; writing is clear, professional, and well-formatted
+10
+TOTAL
+100
+
+
+F. Peer Evaluation
+A peer evaluation mechanism will be used to determine each group member�s contribution factor. The contribution factor will be multiplied with the group marks obtained to yield individual member�s final marks. Every group member must submit his/her peer evaluation and evaluate every member in the group. A peer evaluation form will be created and announced later for each student to fill in after completing the project.
+The contribution factor will be computed for each group member based on the formula stipulated below:
+Peer Evaluation Score
+Contribution Factor
+0-4
+0
+5-8
+0.2
+9-12
+0.4
+13-16
+0.6
+17-20
+0.8
+21-24
+1.0
+
+Each student�s final contribution score will be the mode of peer-assigned scores, or the mean if multiple modes exist. Disputes in peer evaluations will be reviewed by the course lecturer.
+The final marks for each student will be computed using the following formula:
+Individual final marks = (Video recorded presentation group marks + Final report group marks) * individual contribution factor
+For example, if a group obtains 8 marks  and 12 marks respectively for video recorded presentation and final report; and the contribution factors for a student is 0.8, the student�s final marks will be:
+(8 + 12) * 0.8  = 16 (out of 30)
+G. Late Submission
+If for some good reasons a group is unable to submit their deliverables by the deadline, the group leader shall email the respective lecturer to seek for a late submission. This should be done prior to the deadline. Late submission without prior approval will have your marks deducted (5% per day overdue), or zero marks be assigned 3 days after the deadline.
+H. Penalties
+If you plagiarize another�s work, or if your submission (development, presentation, or report) is predominantly AI-generated with minimal or no human effort, one or more of the following penalties may apply:
+� Loss of all or partial marks for the assessment items;
+� Downgrading the final grade in the course;
+� Imposing a grade of failure in the course.
+
+-END-
+
+WIA2007 Group Project
+Sem. 1, 2025/2026
+
+
+CTK	 Page 1 of 2
+
+

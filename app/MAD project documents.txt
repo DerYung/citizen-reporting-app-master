@@ -1,0 +1,975 @@
+Research
+Reporting Portals
+ 
+1.RMP e-Reporting system
+(non criminal case)
+-website - https://ereporting.rmp.gov.my/
+RMP e-Reporting System is a service provided by RMP to enable the public to make police reports online, which do not involve criminal cases and/or which do not require further investigation by the police.
+Types of e-Reporting:
+* Missing/Loss of Identity Card
+* Missing/Loss of Passport
+* Missing/ Loss of Credit/ATM Card
+* Missing/ Loss of Handphone
+* Missing/Loss of Laptop
+* Missing/Loss of Road Tax
+* Housemaid who ran away from employer
+ 
+Road incident e-report instruction
+1. Insert the incident details
+2. Enter the incident statement
+3. Submit the report to e-reporting PDRM
+4. Make a payment in the MyBayar System for a copy of the report and road accident photos.
+5. Receive documents from the MyBayar System for insurance claims.
+ 
+ 
+2. MACC /SRPM (Malaysia anti corruption commission)
+certain documents are only available in BM
+* toll free phone num 1-800-88-6000
+* MACC mobile app
+  
+
+ 
+3.Malaysia Corruption watch(NGO)
+4. The center to combat corruption and cronyism (NGO)
+Whistleblower Protection
+Successful law enforcement and anti-corruption strategies depend largely on the willingness and ability of individuals to provide information to authorities and give evidence in a court of law. The Whistleblower Protection Act 2010 promotes the disclosure of information about corruption or other misconduct, but limitations to the law exist that can deny protection to whistleblowers on a handful of grounds.
+Whistleblowing comes with serious risks. Whistleblowers must be protected with better laws and progressive judicial decisions, supported to navigate the legal system, and encouraged by a celebration of the good that whistleblowers do.
+ 
+financial support
+  
+
+5. Transparency international malaysia (NGO)
+provides a
+Guidance on Good Practice and Checklist for Adequate Procedures
+ 
+ 
+Relevant laws
+* Whistleblower Protection Act 2010 (WPA) – protects individuals who report wrongdoing to enforcement agencies from having their identity disclosed, or from retaliation.
+* MACC Act 2009 – Section 65 specifically protects the identity of informants in corruption cases.
+ 
+MyGovt Reform Tracker
+The Malaysian Government Reforms Tracker (MGRT) tracks the progress of the following 16 institutional reform areas in the administrative system.
+All Malaysians and stakeholders are invited to keep urging the government to fulfil them to strengthen the country’s governing institutions and effectively address corruption in Malaysia.
+ 
+
+
+Proposal
+📱 ReportLY: Unified Citizen Reporting for Safer and More Transparent Communities
+🎯 Supporting SDG 16 – Peace, Justice & Strong Institutions
+🌆 and SDG 11 – Sustainable Cities & Communities
+________________
+
+
+1. Introduction and Problem Context
+Citizens often face diverse situations that require reporting — from lost items and public complaints to corruption or safety concerns. However, these reports often require different information formats and are handled by different agencies (e.g., RMP, MACC, Local Councils, NGOs).
+Existing systems are disjointed, and citizens must navigate multiple portals, each with unique forms and submission requirements.
+ReportLY bridges this gap by introducing a customizable, multi-agency citizen reporting system that allows:
+* Citizens to report various issues using agency-specific report templates (e.g., RMP e-Reporting, MACC corruption reports).
+* Organizations to design and manage their own reporting formats and processing workflows within the same app environment.
+This approach ensures flexibility, inclusivity, and scalability — making it possible for any civic or enforcement agency to adopt the platform in the future.
+Supports:
+* SDG 16: Enhancing justice, transparency, and trust in institutions.
+* SDG 11: Fostering safer, inclusive, and responsive communities.
+________________
+
+
+2. System Requirements
+2.1 Functional Requirements
+ 
+Module
+ 
+ 
+	Function
+ 
+ 
+	Description
+ 
+ 
+	1. Customizable Multi-Agency Reporting (Citizen UI)
+ 
+ 
+	FR1.1
+ 
+ 
+	Citizens choose the organization (e.g., RMP, MACC, Local Council).
+ 
+ 
+	
+
+ 
+ 
+	FR1.2
+ 
+ 
+	Each organization defines its own report template (custom input fields, attachments, and rules).
+ 
+ 
+	
+
+ 
+ 
+	FR1.3
+ 
+ 
+	Reports include title, description, optional location, and media uploads. System assigns a unique Report ID.
+ 
+ 
+	
+
+ 
+ 
+	FR1.4
+ 
+ 
+	Citizens can opt to submit anonymously or as registered users.
+ 
+ 
+	2. Organization Configuration & Customization (Admin UI)
+ 
+ 
+	FR2.1
+ 
+ 
+	Organization admins can create or modify their report form templates (text fields, dropdowns, checkboxes, file inputs).
+ 
+ 
+	
+
+ 
+ 
+	FR2.2
+ 
+ 
+	Admins define categories, required fields, and submission rules (e.g., mandatory attachments, validation).
+ 
+ 
+	
+
+ 
+ 
+	FR2.3
+ 
+ 
+	Admins can customize workflow settings (auto-forwarding, verification steps, notification triggers).
+ 
+ 
+	3. Verification & Forwarding (Admin UI)
+ 
+ 
+	FR3.1
+ 
+ 
+	Admins can view submitted reports based on their organization’s template.
+ 
+ 
+	
+
+ 
+ 
+	FR3.2
+ 
+ 
+	Reports can be marked as Verified, Rejected, Resolved, or Forwarded.
+ 
+ 
+	
+
+ 
+ 
+	FR3.3
+ 
+ 
+	Forwarded reports include a digital audit trail and timestamp.
+ 
+ 
+	4. Transparency Dashboard (Admin UI)
+ 
+ 
+	FR4.1
+ 
+ 
+	Displays categorized statistics filtered by organization, category, and status.
+ 
+ 
+	
+
+ 
+ 
+	FR4.2
+ 
+ 
+	Visual analytics (bar/pie charts) and export options (CSV/PDF).
+ 
+ 
+	
+
+ 
+ 
+	FR4.3
+ 
+ 
+	Shows anonymized public-facing metrics for transparency.
+ 
+ 
+	5. Citizen Support Modules
+ 
+ 
+	FR5.1
+ 
+ 
+	Tracking: Citizens check report status by Report ID or account.
+ 
+ 
+	
+
+ 
+ 
+	FR5.2
+ 
+ 
+	Resource Hub: Provides guides and safety/ethics materials.
+ 
+ 
+	
+
+ 
+ 
+	FR5.3
+ 
+ 
+	Feedback: Citizens share app or case-handling feedback.
+ 
+ 
+	 
+________________
+
+
+2.2 Non-Functional Requirements
+ 
+Type
+ 
+ 
+	Description
+ 
+ 
+	Security
+ 
+ 
+	AES-256 local encryption and HTTPS/TLS for all data transfer.
+ 
+ 
+	Privacy
+ 
+ 
+	No PII shared with organizations unless explicitly allowed.
+ 
+ 
+	Customizability
+ 
+ 
+	Organizations can independently manage their own form templates.
+ 
+ 
+	Performance
+ 
+ 
+	Load time for reports and dashboards ≤ 3 seconds.
+ 
+ 
+	Usability
+ 
+ 
+	Clean, bilingual (English/Malay) UI with consistent navigation.
+ 
+ 
+	 
+________________
+
+
+3. Architecture & Design Overview
+Technology Stack
+* Frontend: Android Studio (Java, XML)
+* Backend: Firebase Firestore + Cloud Functions
+* Storage: Firebase Storage (images, documents)
+* Authentication: Firebase Auth (Email/Anonymous)
+* Notifications: Firebase Cloud Messaging
+________________
+
+
+Database Entities
+ 
+Entity
+ 
+ 
+	Description
+ 
+ 
+	Reports
+ 
+ 
+	Stores citizen submissions (ID, organizationID, category, data fields, attachments, status).
+ 
+ 
+	Organizations
+ 
+ 
+	Stores agency details, jurisdiction, contact info, and custom form schema.
+ 
+ 
+	Admins
+ 
+ 
+	Authenticated users managing organizational data and reports.
+ 
+ 
+	Templates
+ 
+ 
+	JSON-based structures defining custom input fields and requirements for each organization.
+ 
+ 
+	Resources
+ 
+ 
+	Articles, infographics, and educational materials for users.
+ 
+ 
+	Feedback
+ 
+ 
+	Citizen-submitted feedback and ratings.
+ 
+ 
+	 
+________________
+
+
+System Workflow
+1. Citizen selects organization (e.g., RMP or MACC).
+2. The app dynamically loads the organization’s custom report form.
+3. Citizen fills required data and submits.
+4. Report is stored and routed to the selected organization.
+5. Admin reviews → verifies, forwards, or resolves based on workflow rules.
+6. Citizen receives updates and can track status.
+7. Admin dashboards update in real-time with analytics.
+________________
+
+
+4. User Interface Overview
+Citizen UI
+* Home: Quick access to report categories or organizations.
+* Submit Report: Dynamic form loading from organization template (custom fields).
+* Track Report: Check report status or view submission history.
+* Resources: View educational materials (RMP, MACC awareness content).
+* Feedback: Provide feedback on report handling or app experience.
+Admin / Organization UI
+* Login: Secure email/password authentication.
+* Dashboard: Overview of current reports and key statistics.
+* Report Management: Review and update individual reports.
+* Template Builder: GUI to create/edit report submission fields.
+* Transparency Dashboard: Visualize analytics and export data.
+* Resource Management: Add or update public learning materials.
+________________
+
+
+5. Testing & Validation
+ 
+Test Type
+ 
+ 
+	Description
+ 
+ 
+	Functional Testing
+ 
+ 
+	Validate module operations for custom report templates.
+ 
+ 
+	Integration Testing
+ 
+ 
+	Ensure compatibility between citizen and admin flows.
+ 
+ 
+	Security Testing
+ 
+ 
+	Test encryption, authentication, and privacy compliance.
+ 
+ 
+	Usability Testing
+ 
+ 
+	Evaluate form adaptability and accessibility.
+ 
+ 
+	Performance Testing
+ 
+ 
+	Monitor database and app performance under load.
+ 
+ 
+	 
+________________
+
+
+6. Stakeholders
+ 
+Stakeholder
+ 
+ 
+	Role
+ 
+ 
+	Citizens
+ 
+ 
+	Submit and track reports using dynamic forms.
+ 
+ 
+	Royal Malaysia Police (RMP)
+ 
+ 
+	Handle customized loss-related reports.
+ 
+ 
+	Malaysian Anti-Corruption Commission (MACC)
+ 
+ 
+	Manage corruption and misconduct cases.
+ 
+ 
+	Local Councils / NGOs
+ 
+ 
+	Add future custom templates for civic issues.
+ 
+ 
+	Developers / Researchers
+ 
+ 
+	Maintain platform and manage backend scalability.
+ 
+ 
+	 
+________________
+
+
+7. Team Roles
+ 
+Role
+ 
+ 
+	Responsibilities
+ 
+ 
+	Project Manager
+ 
+ 
+	Oversees project planning, deliverables, and communication.
+ 
+ 
+	Lead Developer
+ 
+ 
+	Implements dynamic form generation and Firebase integration.
+ 
+ 
+	UI/UX Designer
+ 
+ 
+	Designs adaptive layouts for multi-organization use.
+ 
+ 
+	Database Developer
+ 
+ 
+	Structures Firestore entities for templates and reports.
+ 
+ 
+	Security Engineer
+ 
+ 
+	Implements authentication, data privacy, and encryption.
+ 
+ 
+	Documentation Lead
+ 
+ 
+	Prepares technical documentation and project presentation.
+ 
+ 
+	
+
+User flow
+
+
+1️⃣ Splash Screen
+↓
+2️⃣ User Type Selection
+├── Citizen
+│ ↓
+│ Citizen Login / Register
+│ ↓
+│ Citizen Dashboard (Main Menu)
+│ ├── Report an Incident
+│ │ ├── Select Category (Lost Item / Complaint / Road Incident / Corruption / Crime)
+│ │ ├── Select Organization (RMP / MACC / Local Council / NGO)
+│ │ ├── Dynamic Form Loads Based on Selected Organization’s Template
+│ │ ├── Input Report Details (Auto-generated fields per organization: e.g., IC Number, Date of Loss, etc.)
+│ │ ├── Attach Photos / Files / Optional GPS Location
+│ │ ├── [Optional] Submit as Anonymous
+│ │ └── Submit → Confirmation → Success (Display Unique Report ID)
+│ │
+│ ├── Track Report
+│ │ ├── View My Reports (List)
+│ │ ├── Select Report → Report Details
+│ │ │ ├── Title, Status, Organization, Progress Updates
+│ │ │ └── Send Feedback (Optional)
+│ │ └── Refresh / Filter Reports
+│ │
+│ ├── Resources
+│ │ ├── Categories (Civic Rights / Safety / Ethics / Reporting Tips)
+│ │ ├── View Articles, Infographics, Videos
+│ │ └── Share to Social Media
+│ │
+│ ├── Feedback (Optional)
+│ │ ├── Choose Feedback Type (App Issue / Suggestion / Response Delay)
+│ │ ├── [Optional] Link to Report ID
+│ │ └── Submit Feedback → Confirmation Popup
+│ │
+│ └── Profile / Settings
+│ ├── View or Edit Name, Email
+│ ├── Toggle Language (EN / BM)
+│ ├── Manage Notifications
+│ └── Logout
+│
+└── Admin / Organization
+↓
+Admin Login
+↓
+Admin Dashboard (Organization Main Panel)
+├── View Reports Overview
+│ ├── Counters: Pending / Verified / Forwarded / Resolved
+│ ├── Graphs (Report Distribution by Type / Status)
+│ └── Recent Reports List (Clickable)
+│
+├── 🧾 Report & Format Management (Unified)
+│ ├── View Full Reports (Dynamic Fields per Template)
+│ │ • View details, attachments, GPS, and citizen info (hidden if anonymous)
+│ │ • Actions Available:
+│ │ ✅ Verify Report
+│ │ 🔁 Forward to Another Organization
+│ │ ❌ Reject Report
+│ │ 📁 Mark as Resolved
+│ │ • Add Internal Notes (visible only to admins)
+│ │ • Update Status → Auto-notify Citizen (if applicable)
+│ │
+│ ├── Create / Customize Report Templates
+│ │ • ➕ Create New Template or Duplicate Existing
+│ │ • ✏️ Add / Remove / Rename Fields (e.g., “IC Number”, “Date of Loss”, “Officer Name”)
+│ │ • ⚙️ Define Field Types (Text, Dropdown, Attachment, Date, GPS, etc.)
+│ │ • 🔒 Set Mandatory / Optional Fields
+│ │ • 👁️ Preview Form (as Citizen View)
+│ │ • 💾 Save & Publish → Updates Citizen Submission Form in Real Time
+│ │ • 🗂️ Manage Existing Templates (Edit / Duplicate / Archive)
+│ │
+│ └── Integration Logic: Citizen forms auto-adjust based on active organizational templates.
+│
+├── Forwarding Module
+│ ├── Select New Organization
+│ ├── Add Optional Note / Justification
+│ └── Confirm Forward → Status Updated to “Forwarded”
+│
+├── Transparency Dashboard
+│ ├── Filters: Date / Category / Organization / Status
+│ ├── Charts: Report Distribution, Resolution Rates
+│ └── Export Aggregated Data (CSV / PDF)
+│
+└── Resource Management
+├── Add / Edit / Delete Educational Resources
+├── Upload Images / PDFs / External Links
+└── Publish for Citizens to Access
+
+
+User pages
+User pages
+________________
+
+
+🧭 Startup & Access Flow
+1. Splash Screen
+* Displays app logo and tagline: “ReportLY – Empowering Safer & Transparent Communities”
+* 2–3 seconds delay before navigation.
+2. User Type Selection
+* Options:
+   * 👤 Citizen
+   * 🏢 Admin / Organization
+* Routes users to their respective login interfaces.
+________________
+
+
+👤 Citizen Flow
+3. Citizen Login / Registration
+* Email + Password registration (optional anonymous access).
+* Firebase Auth stores unique citizen profile.
+* Redirects to Citizen Dashboard after login.
+________________
+
+
+🏠 Citizen Dashboard
+Purpose: Central hub for citizen actions.
+Contains:
+* Quick Access Buttons:
+   * 📝 Submit Report
+   * 📊 Track Report
+   * 📚 Resources
+   * 💬 Feedback
+* Optional banner: “Report incidents safely and anonymously.”
+________________
+
+
+📢 Submit Report Flow (Dynamic Form System)
+4. Select Organization
+* Citizen chooses from registered organizations (fetched from Firestore):
+   * Royal Malaysia Police (RMP)
+   * Malaysian Anti-Corruption Commission (MACC)
+   * Local Council / NGO (optional future inclusion)
+5. Load Organization-Specific Report Form
+* App retrieves the custom form template for the selected organization from Firestore.
+* Example:
+   * RMP Template:
+   * Categories → Missing IC / Lost Passport / Lost Credit Card / Lost Handphone / Lost Laptop / Lost Road Tax / Housemaid Ran Away.
+   * Required Fields → Item Type, Description, Location, Date Lost, Attachments.
+   * MACC Template:
+   * Categories → Bribery / Misuse of Power / Fraud.
+   * Required Fields → Description, Department Involved, Evidence Upload (optional), Date, Anonymous toggle.
+6. Fill & Submit Report
+* Dynamic fields generated from template schema (text, dropdown, upload, checkbox).
+* Optional anonymous submission.
+* “Submit Report” button triggers confirmation dialogue.
+* System assigns a unique Report ID, stores in Firestore under selected organization.
+* Citizen sees “Submission Successful” message with tracking option.
+________________
+
+
+🔍 Track Report Flow
+7. Track Report
+* Input: Report ID or view own submitted reports (if logged in).
+* Output:
+   * Report Title & Type
+   * Organization Handling
+   * Current Status (Pending / Verified / Forwarded / Resolved / Rejected)
+   * Timestamp and updates
+* Citizens can receive push notifications (via Firebase Cloud Messaging) for status changes.
+________________
+
+
+📚 Resources Flow
+8. Access Resources
+* Sections:
+   * Citizen Rights & Responsibilities
+   * Reporting Guidelines
+   * Ethics & Anti-Corruption Awareness
+   * Safety & Urban Living Tips
+* Format: Articles, infographics, short videos (admin-uploaded).
+* Option: Share resource via social media.
+________________
+
+
+💬 Feedback Flow
+9. Submit Feedback
+* Input:
+   * Type of Feedback (App Issue / Response Delay / Suggestion / Other).
+   * Optional Report ID.
+   * Comment box.
+* Data stored in Firestore → accessible by admins.
+* Confirmation: “Thank you for your feedback!”
+________________
+________________
+
+
+🏢 Admin / Organization Flow
+3. Admin Login
+* Email & Password (Firebase Auth).
+* Authentication verifies organization ID.
+* Redirects to Admin Dashboard.
+________________
+
+
+🖥️ Admin Dashboard
+Purpose: Central management view for organization reports.
+Contains:
+* Quick metrics:
+   * Total Reports
+   * Pending / Verified / Resolved / Forwarded
+* Shortcuts to:
+   * 📂 Manage Reports
+   * ⚙️ Customize Report Form
+   * 📊 Transparency Dashboard
+   * 📚 Manage Resources
+________________
+
+
+⚙️ Customize Report Form (Template Builder)
+4. Template Builder Page
+* Admins can create/edit their organization’s report form template.
+* GUI allows:
+   * Add / remove input fields (text, dropdown, file upload, date picker, etc.)
+   * Define mandatory fields.
+   * Set report categories and descriptions.
+* Example:
+   * RMP adds “Lost Item Type” dropdown and “Date Lost” input.
+   * MACC adds “Department Involved” and “Anonymous Allowed” toggle.
+* Saved template is stored in Firestore (JSON schema).
+* Citizens instantly see updated forms next time they select this organization.
+________________
+
+
+📝 Report Management Flow
+5. View Reports
+* Reports displayed according to admin’s organization template fields.
+* Each entry shows:
+   * Report ID, Category, Submission Date, Status.
+* Click to view full report details.
+6. Manage Reports
+* Available actions:
+* ✅ Verify
+* 🔁 Forward (to another organization)
+* 📁 Mark as Resolved
+* ❌ Reject
+* Optional comment box for notes.
+* Forwarding triggers dialog:
+   * Select organization → confirm → Firestore updates “Forwarded To” + timestamp.
+________________
+
+
+📊 Transparency Dashboard Flow
+7. Analytics Overview
+* Visual charts for:
+   * Report distribution by category.
+   * Resolution rate by time or department.
+* Filters by:
+   * Date range, Category, or Status.
+* Export data (CSV / PDF) for record-keeping or public transparency.
+________________
+
+
+📚 Resource Management Flow
+8. Manage Resources
+* Upload educational materials for citizen users (articles, posters, awareness content).
+* CRUD operations:
+   * Create / Edit / Delete / Preview resource.
+* Updates reflect in Citizen UI instantly.
+________________
+
+
+🔐 Logout
+* Ends current session, returns to User Type Selection screen.
+
+
+Reference organizations
+Reporting Portals
+ 
+1.RMP e-Reporting system
+(non criminal case)
+-website - https://ereporting.rmp.gov.my/
+RMP e-Reporting System is a service provided by RMP to enable the public to make police reports online, which do not involve criminal cases and/or which do not require further investigation by the police.
+Types of e-Reporting:
+* Missing/Loss of Identity Card
+* Missing/Loss of Passport
+* Missing/ Loss of Credit/ATM Card
+* Missing/ Loss of Handphone
+* Missing/Loss of Laptop
+* Missing/Loss of Road Tax
+* Housemaid who ran away from employer
+ 
+Road incident e-report instruction
+1. Insert the incident details
+2. Enter the incident statement
+3. Submit the report to e-reporting PDRM
+4. Make a payment in the MyBayar System for a copy of the report and road accident photos.
+5. Receive documents from the MyBayar System for insurance claims.
+ 
+ 
+________________
+
+
+2. MACC /SRPM (Malaysia anti corruption commission)
+certain documents are only available in BM
+* toll free phone num 1-800-88-6000
+* MACC mobile app
+  
+
+
+
+Guidelines
+   I.           Final Report (Week 14) – 20%
+The final report serves as comprehensive documentation of your team’s project journey, from problem understanding to implementation and evaluation. It consolidates both the technical depth and collaborative effort of the team. The report should not exceed 15 pages (excluding appendices) and 2500 words, formatted in 12-point Times New Roman, double spacing (except for tables).
+Your report should include the following sections:
+1.      Introduction and Problem Context
+Provide an overview of the chosen SDG and the selected target. Explain the relevance of your proposed mobile application to the chosen target.
+2.      System Requirements
+a.      Findings from User Study: Summarize insights from interviews or surveys conducted to understand user needs.
+b.      Functional Requirements: At least five modules, each with three detailed functional requirements, describing how each functionality contributes to achieving the selected SDG target.
+c.      Non-functional Requirements: Up to two non-functional requirements, with clear justifications for their importance to your app’s success.
+3.      Architecture and Design
+Present the key elements of your app design, including user interface (UI) layout and design principles, draft activities with suitable colour schemes, and database or data structure design.
+4.      System Implementation
+Describe the collaborative development environment, coding style and conventions, and provide representative source code segments of key features, supported by relevant UI screenshots.
+5.      Testing and Validation
+Explain the testing strategies and approaches used to verify that both functional and non-functional requirements are achieved.
+6.      Team Roles and Contributions
+Document the roles, responsibilities and tasks completed of each team member throughout the project, supported with evidence such as Git commit logs or Trello reports.
+7.      References and academic writing
+Include all cited sources (e.g. news reports, journal and conference papers) in an appropriate academic referencing format.
+ 
+Submission due: 12pm, Friday 23 January 2026
+ 
+ 
+ 
+E. Assessments
+The project will be assessed according to a set of evaluation criteria, each with its corresponding weightage as outlined in the following section. Each criterion reflects a key aspect of your project’s quality, from technical implementation to teamwork and presentation.
+ 
+Performance for each criterion will be assessed using the following scale, with corresponding scores and quality descriptors provided for each type of evaluation (oral presentation, technical content, or written work). Scores will be awarded based on how well your project demonstrates understanding, creativity, technical soundness, and effective collaboration in achieving the identified SDG target.
+ 
+Quality
+	Excellent
+	Good
+	Average
+	Poor
+	Very Poor
+	Score
+	9-10
+	7-8
+	5-6
+	3-4
+	0-2
+	Oral Presentation
+	Highly engaging and technically sound.
+	Clear and well-organized presentation with minor issues.
+	Meets basic requirements but lacks polish or depth.
+	Disorganized, incomplete, or unclear.
+	None or fails to meet minimum expectations.
+	Technical Content
+	Demonstrates deep understanding, innovation, and strong justification.
+	Meets expectations with clear, accurate, and well-executed work.
+	Adequate effort, shows reasonable understanding with minor gaps
+	Weak execution, limited understanding or incomplete work.
+	Minimal or no effort, fails to meet basic requirements.
+	Written Work
+	Polished and professional academic writing that enhances comprehension
+	Mostly well-written and formatted; minor issues only.
+	Adequate but requires editing for clarity and consistency.
+	Unpolished or inconsistent writing, distracts from content.
+	Disorganized, error-prone, or non-academic writing.
+	 
+ 
+ I.           Video Recorded Presentation (Weeks 13) – 10%
+ 
+No
+	Criteria
+	Weightage
+	1
+	Project Overview
+Provides a clear, compelling introduction to the SDG and target; explains strong, logical alignment between the app and the SDG objectives.
+	10
+	2
+	System Demonstration
+Demonstrates all major features seamlessly; functions are clearly mapped to requirements; app runs smoothly with professional flow.
+	30
+	3
+	Design and Usability Considerations
+UI/UX principles clearly articulated and well-reflected in design; shows high usability, accessibility, and aesthetic appeal.
+	10
+	4
+	Technical Implementation
+Clear, concise explanation of tools, frameworks, and data handling; shows solid understanding of system architecture with examples or visuals.
+	20
+	5
+	Verification of Non-Functional Requirements
+Provides concrete evidence (tests, results, examples) showing that non-functional requirements are met.
+	10
+	6
+	Team Contributions
+Each member presents confidently on their assigned part; roles are clear, balanced, and technically justified.
+	10
+	7
+	Closing Summary
+Ends with a concise summary highlighting key achievements, lessons learned, and potential improvements; leaves a professional impression.
+	10
+	TOTAL
+	100
+	 
+II.           Final Report (Week 14) – 20%
+ 
+No
+	Criteria
+	Weightage
+	1
+	Introduction and Problem Context
+Clearly explains the SDG, target, and relevance of the app; demonstrates strong understanding of problem context
+	10
+	2
+	System requirements
+	·        User Study Findings
+Provides comprehensive, insightful summary of user interviews/surveys; clearly informs system requirements.
+	5
+	·        Functional Requirements
+At least 5 modules, each with 3 clear, well-justified functional requirements fully aligned with the selected SDG target.
+	15
+	·        Non-Functional Requirements
+Up to 2 non-functional requirements clearly justified and essential for app success.
+	5
+	3
+	Architecture and Design
+Well-structured UI/UX, draft activities, colour schemes, and database/data structures; design principles clearly explained
+	10
+	4
+	System Implementation
+Collaborative environment, coding style, conventions, and key source code segments clearly documented; screenshots support implementation.
+	20
+	5
+	Testing and Validation
+Clear description of testing strategies; evidence shows verification of functional and non-functional requirements.
+	15
+	6
+	Team Roles and Contributions
+Roles and responsibilities fully documented; contributions supported with evidence (Git/Trello logs).
+	10
+	7
+	References and academic writing
+All sources properly cited in consistent academic style; writing is clear, professional, and well-formatted
+	10
+	TOTAL
+	100
+	 
+
+
+Report Forms Structure
+Lost Items 
+
+
+Complaint 
+
+
+Corruption
+
+
+Road Incident 
+
+
+Crime 
+Encryption
+Encryption On Info of Whistlebowler in Database
+
+      
+
+
+FULL Guide to Encryption & Decryption in Android (Keystore, Ciphers and more)
+
+
+#6 Firebase Firestore | Android Studio setup and how to add data to Firestore
+Encryption flow
+,

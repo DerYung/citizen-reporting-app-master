@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_filter"
+        android:icon="@drawable/ic_filters"
+        android:title="Filter by Category" />
+
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh"
+        android:title="Refresh" />
+
+    <item
+        android:id="@+id/action_sort_newest"
+        android:title="Sort by Newest" />
+
+    <item
+        android:id="@+id/action_sort_oldest"
+        android:title="Sort by Oldest" />
+
+</menu>

@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ReportLY" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Keep default Material3 colors for BottomAppBar -->
+        <!-- Only override specific components where needed -->
+    </style>
+
+    <!-- res/values/styles.xml -->
+    <style name="MyHintStyle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/actor</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Theme.ReportLY" parent="Base.Theme.ReportLY" />
+
+    <style name="BottomNavigation.Ripple" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemRippleColor">@color/teal</item>
+    </style>
+
+    <style name="CustomChip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@android:color/white</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">#E0E0E0</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="CustomTextInputEditTextLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">#E0E0E0</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+</resources>

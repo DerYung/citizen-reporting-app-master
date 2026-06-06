@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/report_image"
+            android:layout_width="63dp"
+            android:layout_height="88dp"
+            android:background="#E0E0E0"
+            android:scaleType="centerInside"
+            android:src="@android:drawable/ic_menu_gallery"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/form_date_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Wed, Apr 28 • 5:30 PM"
+            android:textColor="#1976D2"
+            android:textSize="12sp"
+            android:fontFamily="@font/archivo"
+            app:layout_constraintStart_toEndOf="@+id/report_image"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/report_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/status_resolved_background"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:text="Resolved"
+            android:fontFamily="@font/actor"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/form_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="ID: 00001"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="@font/archivo"
+            app:layout_constraintStart_toStartOf="@+id/form_date_time"
+            app:layout_constraintTop_toBottomOf="@+id/form_date_time" />
+
+        <ImageView
+            android:id="@+id/report_type_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="8dp"
+            android:src="@android:drawable/ic_menu_info_details"
+            app:layout_constraintStart_toStartOf="@+id/form_title"
+            app:layout_constraintTop_toBottomOf="@+id/form_title" />
+
+        <TextView
+            android:id="@+id/report_type_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Loss of Item"
+            android:fontFamily="@font/actor"
+            app:layout_constraintBottom_toBottomOf="@+id/report_type_icon"
+            app:layout_constraintStart_toEndOf="@+id/report_type_icon"
+            app:layout_constraintTop_toTopOf="@+id/report_type_icon" />
+
+        <ImageView
+            android:id="@+id/owner_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="4dp"
+            android:src="@drawable/ic_location"
+            app:tint="@android:color/darker_gray"
+            app:layout_constraintStart_toStartOf="@+id/report_type_icon"
+            app:layout_constraintTop_toBottomOf="@+id/report_type_icon" />
+
+        <TextView
+            android:id="@+id/form_owner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Klang, Selangor"
+            android:fontFamily="@font/actor"
+            app:layout_constraintBottom_toBottomOf="@+id/owner_icon"
+            app:layout_constraintStart_toEndOf="@+id/owner_icon"
+            app:layout_constraintTop_toTopOf="@+id/owner_icon" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

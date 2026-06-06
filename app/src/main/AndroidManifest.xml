@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/reportly_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/reportly_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ReportLY">
+        <activity
+            android:name=".citizen.MapPickerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenReportDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenReportFillActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminFormBuilderActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ReportLY"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".citizen.CitizenHostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenResourcesDetails"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenNotificationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".citizen.CitizenReportFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenReportFormOrganizationSelection"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenLatestUpdate"
+            android:exported="false" />
+        <activity
+            android:name=".citizen.CitizenFeedback"
+            android:exported="false" />
+
+        <activity
+            android:name=".SignUp"
+            android:exported="false" />
+        <activity
+            android:name=".SignIn"
+            android:exported="false" />
+
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminHostActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ReportLY" />
+        <activity
+            android:name=".admin.AdminCreateReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminCreateResourceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminEditQuestionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminReportDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminViewReportsActivity"
+            android:exported="false" />
+
+        <activity android:name=".admin.AdminUsersActivity"
+            android:exported="false" />
+
+        <activity android:name=".admin.AuditLogActivity"
+            android:exported="false" />
+
+        <activity android:name=".admin.AdminNotificationActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+    </application>
+
+</manifest>

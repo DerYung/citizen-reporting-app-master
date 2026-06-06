@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "433009784246",
+    "project_id": "report-ly",
+    "storage_bucket": "report-ly.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433009784246:android:e800b60d63476c81fafd17",
+        "android_client_info": {
+          "package_name": "com.example.reportly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433009784246-50dpsecgo6775vbk8jaqi22gqfkjhi2o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reportly",
+            "certificate_hash": "7b313efd4716b1171e0a82d2d0200ad10d8706b8"
+          }
+        },
+        {
+          "client_id": "433009784246-f8qlkklahp3ar33a204kren37iappv7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcU-8POtIrQGKmKuY4mP7kIAMviqmZYZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433009784246-f8qlkklahp3ar33a204kren37iappv7g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

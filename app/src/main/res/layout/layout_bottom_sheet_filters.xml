@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filter Reports"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="By Category"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="24dp">
+
+        <CheckBox android:id="@+id/cb_lost_item" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lost Items" android:checked="true"/>
+        <CheckBox android:id="@+id/cb_road" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Road Incidents" android:checked="true"/>
+        <CheckBox android:id="@+id/cb_corruption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Corruption" android:checked="true"/>
+        <CheckBox android:id="@+id/cb_complaint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Complaints" android:checked="true"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_apply_filters"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Apply Filters"
+        android:backgroundTint="#00BCD4"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"/>
+
+</LinearLayout>
